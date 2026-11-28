@@ -68,7 +68,7 @@
     "taze": "^21.3.0",
     "temporal-polyfill": "^1.0.8",
     "tsdown": "^0.23.7",
-    "type-fest": "^5.10.0",
+    "type-fest": "^6.0.3",
     "typescript": "^6.0.3",
     "vite-plugin-circular-dependency": "^0.6.0",
     "vitest": "^5.1.1"
