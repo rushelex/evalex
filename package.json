@@ -44,7 +44,7 @@
     "@fast-check/vitest": "^0.6.1",
     "@lezer/highlight": "^1.2.5",
     "@testing-library/dom": "^10.4.2",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@tiptap/core": "^3.35.1",
     "@tiptap/pm": "^3.35.1",
     "@total-typescript/ts-reset": "^0.6.1",
